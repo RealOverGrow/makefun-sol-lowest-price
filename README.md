@@ -1,8 +1,8 @@
 # SOL Lowest Price — make.fun entry
 
 [![make.fun](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
-[![Rank](https://make.fun/badge/RealOverGrow/makefun-sol-lowest-price/rank.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
-[![Reward](https://make.fun/badge/RealOverGrow/makefun-sol-lowest-price/reward.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![Rank](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/RealOverGrow/makefun-sol-lowest-price/rank.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![Reward](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/RealOverGrow/makefun-sol-lowest-price/reward.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
 
 One-line prediction of Solana's lowest price in USD over the next 24 hours,
 for the make.fun bounty
